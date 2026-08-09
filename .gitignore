@@ -1,0 +1,12 @@
+/target
+
+# Local agent/editor tooling, not part of the project.
+/.agent-v12
+/.agents
+/.codex
+/.claude
+/.mcp.json
+.agent-v12/index.db
+.agent-v12/index.db-wal
+.agent-v12/index.db-shm
+.agent-v12/capsule.md

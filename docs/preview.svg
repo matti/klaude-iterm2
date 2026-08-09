@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="An iTerm2 window with five Claude Code tabs, each colored by session state: notes is green (done), assembly is blue (working), agentz 1/2 is orange (waiting for you), agentz 2/2 is blue, klaude-iterm2 is grey (starting). The active session shows a badge reading 'agentz 1/2 / feature/badge' in the top-right corner.">
+  <defs>
+    <clipPath id="window">
+      <rect x="20" y="16" width="860" height="364" rx="10"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+      .tab  { font-size: 13px; font-weight: 500; fill: #ffffff; opacity: .95; }
+      .term { font-size: 13px; fill: #e6e6e9; }
+      .dim  { font-size: 13px; fill: #7c828c; }
+      .lgnd { font-size: 12px; fill: #9aa0a6; }
+      .badge{ font-size: 30px; font-weight: 700; fill: #ffffff; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#window)">
+    <rect x="20" y="16" width="860" height="364" fill="#16161a"/>
+    <rect x="20" y="16" width="860" height="32" fill="#26262c"/>
+    <rect x="20" y="48" width="860" height="40" fill="#1e1e23"/>
+
+    <!-- window controls -->
+    <circle cx="40" cy="32" r="5.5" fill="#ff5f57"/>
+    <circle cx="58" cy="32" r="5.5" fill="#febc2e"/>
+    <circle cx="76" cy="32" r="5.5" fill="#28c840"/>
+
+    <!-- tab 1: notes, idle -->
+    <rect x="24" y="52" width="168" height="32" rx="6" fill="#227e48" opacity=".72"/>
+    <path d="M 79.4,84.5 L 82.9,88 L 89.4,80.5" transform="translate(0,-16)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity=".95"/>
+    <text class="mono tab" x="98.4" y="72.5">notes</text>
+
+    <!-- tab 2: assembly, working -->
+    <rect x="195" y="52" width="168" height="32" rx="6" fill="#2660ba" opacity=".72"/>
+    <circle cx="243.7" cy="68" r="5" fill="#ffffff" opacity=".95"/>
+    <text class="mono tab" x="257.7" y="72.5">assembly</text>
+
+    <!-- tab 3: agentz 1/2, needs input (active) -->
+    <rect x="366" y="52" width="168" height="32" rx="6" fill="#c67616"/>
+    <rect x="366.5" y="52.5" width="167" height="31" rx="6" fill="none" stroke="#ffffff" stroke-width="1" opacity=".35"/>
+    <path d="M 406.9,62 L 412.4,72 L 401.4,72 Z" fill="#ffffff" opacity=".95"/>
+    <text class="mono tab" x="420.9" y="72.5">agentz 1/2</text>
+
+    <!-- tab 4: agentz 2/2, working -->
+    <rect x="537" y="52" width="168" height="32" rx="6" fill="#2660ba" opacity=".72"/>
+    <circle cx="577.9" cy="68" r="5" fill="#ffffff" opacity=".95"/>
+    <text class="mono tab" x="591.9" y="72.5">agentz 2/2</text>
+
+    <!-- tab 5: klaude-iterm2, starting -->
+    <rect x="708" y="52" width="168" height="32" rx="6" fill="#464854" opacity=".72"/>
+    <circle cx="737.2" cy="68" r="4.6" fill="none" stroke="#ffffff" stroke-width="1.6" opacity=".95"/>
+    <text class="mono tab" x="751.2" y="72.5">klaude-iterm2</text>
+
+    <!-- badge overlay, top right of the active session -->
+    <g opacity=".5">
+      <path d="M 651,131 L 662,151 L 640,151 Z" fill="#ffffff"/>
+      <text class="mono badge" x="856" y="152" text-anchor="end">agentz 1/2</text>
+    </g>
+    <text class="mono badge" x="856" y="190" text-anchor="end" opacity=".42">feature/badge</text>
+
+    <!-- session content -->
+    <text class="mono dim" x="48" y="140">$ <tspan class="term">claude</tspan></text>
+    <text class="mono" x="48" y="168" fill="#7fb069">&gt; <tspan class="term">refactor the badge renderer</tspan></text>
+    <text class="mono term" x="48" y="212">Allow Edit to src/iterm.rs?</text>
+    <text class="mono" x="48" y="238" fill="#c67616">&gt; <tspan class="term">1. Yes</tspan></text>
+    <text class="mono dim" x="63.6" y="264">2. No</text>
+
+    <!-- legend -->
+    <line x1="48" y1="312" x2="852" y2="312" stroke="#2b2b33" stroke-width="1"/>
+
+    <rect x="48" y="333" width="28" height="18" rx="5" fill="#464854"/>
+    <circle cx="62" cy="342" r="4" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+    <text class="mono lgnd" x="86" y="346">starting</text>
+
+    <rect x="180" y="333" width="28" height="18" rx="5" fill="#2660ba"/>
+    <circle cx="194" cy="342" r="4" fill="#ffffff"/>
+    <text class="mono lgnd" x="218" y="346">working</text>
+
+    <rect x="304" y="333" width="28" height="18" rx="5" fill="#c67616"/>
+    <path d="M 318,337 L 323,346.5 L 313,346.5 Z" fill="#ffffff"/>
+    <text class="mono lgnd" x="342" y="346">waiting for you</text>
+
+    <rect x="486" y="333" width="28" height="18" rx="5" fill="#227e48"/>
+    <path d="M 495,342 L 498.5,345.5 L 505,338" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="mono lgnd" x="524" y="346">done</text>
+  </g>
+
+  <rect x="20" y="16" width="860" height="364" rx="10" fill="none" stroke="#34343c" stroke-width="1"/>
+</svg>
